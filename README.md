@@ -13,7 +13,6 @@ self-hosting, automating, and occasionally sleeping. mca '27.
 | project | what it does |
 |---|---|
 | **[bgswish-engine](https://github.com/s4chdev/bgswish-engine)** | fast in-browser ai background removal |
-| **[hermes-chatgpt-web](https://github.com/s4chdev/hermes-chatgpt-web)** | use chatgpt web like an openai-style api |
 | **[chatcart](https://github.com/s4chdev/chatcart)** | ai shopping agent, built for the paypal ai hackathon |
 | **[kord](https://github.com/s4chdev/kord)** | self-hostable discord music bot on lavalink, with lyrics, filters and ai chat |
 | **[xend](https://github.com/s4chdev/xend)** | end-to-end encrypted, self-destructing file transfer with short links |
