@@ -16,7 +16,7 @@ self-hosting, automating, and occasionally sleeping. mca '27.
 | **[hermes-chatgpt-web](https://github.com/s4chdev/hermes-chatgpt-web)** | use chatgpt web like an openai-style api |
 | **[chatcart](https://github.com/s4chdev/chatcart)** | ai shopping agent, built for the paypal ai hackathon |
 | **[kord](https://github.com/s4chdev/kord)** | self-hostable discord music bot on lavalink, with lyrics, filters and ai chat |
-| **[axio-send](https://github.com/s4chdev/axio-send-cf)** | e2e encrypted, self-destructing file sharing on cloudflare workers + r2 |
+| **[xend](https://github.com/s4chdev/xend)** | end-to-end encrypted, self-destructing file transfer with short links |
 | **[otofx](https://github.com/s4chdev/otofx)** | tiny, dependency-free ui sounds via web audio |
 
 ### stack
